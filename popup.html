@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto Fill Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🚀 Auto Fill Form</h1>
+      <p class="subtitle">Isi data sekali, gunakan berkali-kali</p>
+    </div>
+
+    <!-- TABS -->
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="atasan">👥 Edit Atasan</button>
+      <button class="tab-btn" data-tab="jabatan">💼 Edit Jabatan</button>
+    </div>
+
+    <!-- TAB 1: EDIT ATASAN -->
+    <div class="tab-content active" id="tab-atasan">
+      <div class="content">
+        <!-- Section 1: Atasan Form - Collapsible (DEFAULT CLOSED) -->
+        <div class="collapsible-section">
+          <div class="section-header clickable collapsed" data-target="atasan-form">
+            <h3>📋 Atasan Form (Target & Realisasi)</h3>
+            <span class="toggle-icon">▼</span>
+          </div>
+
+          <div class="section-content collapsed" id="atasan-form">
+            <div class="form-group">
+              <label for="nip">NIP Atasan</label>
+              <input type="text" id="nip" placeholder="Masukkan NIP Atasan">
+            </div>
+
+            <div class="form-group">
+              <label for="jabatan">Jabatan Atasan</label>
+              <input type="text" id="jabatan" placeholder="Masukkan Jabatan Atasan">
+            </div>
+
+            <div class="form-group">
+              <label for="unitKerja">Unit Kerja</label>
+              <input type="text" id="unitKerja" placeholder="Masukkan Unit Kerja">
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 2: Atasan Penilai - Collapsible (DEFAULT CLOSED) -->
+        <div class="collapsible-section">
+          <div class="section-header section-header-2 clickable collapsed" data-target="atasan-penilai">
+            <h3>👤 Atasan Penilai</h3>
+            <span class="toggle-icon">▼</span>
+          </div>
+
+          <div class="section-content collapsed" id="atasan-penilai">
+            <div class="form-group">
+              <label for="nipPenilai">NIP Atasan Penilai</label>
+              <input type="text" id="nipPenilai" placeholder="Masukkan NIP Atasan Penilai">
+            </div>
+
+            <div class="form-group">
+              <label for="jabatanPenilai">Jabatan Atasan Penilai</label>
+              <input type="text" id="jabatanPenilai" placeholder="Masukkan Jabatan Atasan Penilai">
+            </div>
+
+            <div class="form-group">
+              <label for="unitKerjaPenilai">Unit Kerja Penilai</label>
+              <input type="text" id="unitKerjaPenilai" placeholder="Masukkan Unit Kerja Penilai">
+            </div>
+          </div>
+        </div>
+
+        <div class="button-group">
+          <button id="saveBtn" class="btn btn-primary">
+            <span class="icon">💾</span>
+            Simpan Data
+          </button>
+          <button id="fillAtasanBtn" class="btn btn-success">
+            <span class="icon">✨</span>
+            Isi Form Atasan
+          </button>
+        </div>
+
+        <div id="statusAtasan" class="status hidden"></div>
+      </div>
+    </div>
+
+    <!-- TAB 2: EDIT JABATAN -->
+    <div class="tab-content" id="tab-jabatan">
+      <div class="content">
+        <div class="info-box">
+          <p>📝 Form ini untuk mengisi <strong>Unit Kerja</strong> pada modal Edit Jabatan</p>
+        </div>
+
+        <div class="form-group">
+          <label for="unitKerjaJabatan">Unit Kerja</label>
+          <input type="text" id="unitKerjaJabatan" placeholder="Masukkan Unit Kerja">
+        </div>
+
+        <div class="button-group">
+          <button id="saveJabatanBtn" class="btn btn-primary">
+            <span class="icon">💾</span>
+            Simpan Data
+          </button>
+          <button id="fillJabatanBtn" class="btn btn-success">
+            <span class="icon">✨</span>
+            Isi Unit Kerja
+          </button>
+        </div>
+
+        <div id="statusJabatan" class="status hidden"></div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>Data tersimpan di browser Anda secara lokal</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>
